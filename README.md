@@ -5,6 +5,8 @@
 [![CI](https://github.com/r69shabh/secureinput/actions/workflows/ci.yml/badge.svg)](https://github.com/r69shabh/secureinput/actions/workflows/ci.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.r69shabh%2Fsecureinput-2F4060)](https://registry.modelcontextprotocol.io/v0/servers?search=secureinput)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2F4060)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r69shabh-secureinput-361d1611/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r69shabh-secureinput-361d1611)
+
 
 SecureInput is an open-source, local-first MCP server for API keys, passwords, and tokens. When your coding agent needs a credential, you type it into a small input that appears **inside the chat**, styled like the host's own composer. The value goes straight to a local command (stdin or env) or a `.env` file. The agent only gets back `{ "ok": true, "status": "completed", "exitCode": 0 }`.
 
